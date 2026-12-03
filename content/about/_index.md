@@ -31,12 +31,12 @@ I'm passionate about building developer tools 🛠️, scalable microservices �
 ## 💼 Experience
 
 ### 🟠 Workday — Machine Learning Intern
-*📅 May 2026 – Jul 2026 | 📍 Pune, India*
+*📅 Feb 2026 - May 2026 | 📍 Pune, India*
 
 - 🤖 Contributed to the development of an internal **AI-powered sales assistant** serving **3,000+ Account Executives**, enabling analysis of customer data, identification of business opportunities, and generation of actionable insights from enterprise data sources including Salesforce, Clari, Tecton, and internal knowledge repositories
 - 🧠 Improved the platform's **LangGraph-based multi-agent architecture** by testing and refining agent routing strategies, enhancing the reliability and effectiveness of agent orchestration
 - 💬 Developed a **chat reconciliation mechanism** that enabled seamless session recovery across page refreshes and transient network failures by buffering streamed LLM responses in memory and synchronizing them with MongoDB-backed conversation history
-- 📊 Built an automated **load-testing framework** for agentic workflows, replacing manual Locust-based testing with a scalable system that validated support for **35 concurrent users** while capturing advanced LLM metrics including **Time-to-First-Token (TTFT), token throughput, and inter-token latency**, complemented by visual performance analytics
+- 📊 Built an automated **load-testing framework** for agentic workflows, replacing manual Locust-based testing with a scalable system that validated support for **35 concurrent users** while capturing advanced LLM metrics including **Time-to-First-Token (TTFT)**, **token throughput**, and **inter-token latency**, complemented by visual performance analytics
 - 📝 Designed and implemented a **dynamic prompt management system** supporting **20+ prompts**, decoupling prompts from the application codebase and enabling runtime prompt updates, version control, and A/B experimentation. Integrated **Databricks MLflow** for prompt tracing and leveraged the internal agent evaluation framework to validate prompt and agent behavior
 - ⚙️ Worked with **Python, React, LangGraph, Amazon Bedrock, Amazon S3, PySpark, Databricks, and MLflow** to build and improve production-scale generative AI workflows and developer tooling
 
@@ -44,7 +44,7 @@ I'm passionate about building developer tools 🛠️, scalable microservices �
 *📅 May 2025 – Jul 2025 | 📍 Pune, India*
 
 - 🔧 Built an internal deployments tracking tool, improving feature traceability and reducing manual verification overhead
-- ⚛️ Developed the front-end with **React.js** and built five back-end microservices (Eureka Service Discovery, API Gateway, User Authentication, Feature Manager, Deployment Tracker) using **Java Spring Boot** and **Oracle SQL**
+- ⚛️ Developed the front-end with **React.js** and built five back-end microservices (Eureka Service Discovery, API Gateway, User Authentication, Feature Manager, Deployment Tracker) using **Java, Spring Boot, MongoDB, and GraphQL**
 - 🏗️ Implemented microservices architecture with unit testing and CI/CD pipelines, ensuring scalable service delivery
 - ☁️ Gained hands-on DevOps experience with **Bitbucket Server**, **Jenkins**, and **Pivotal Cloud Foundry (PCF)** for automated builds and cloud deployments
 
