@@ -1,5 +1,5 @@
 baseURL: https://satvikg7.github.io/
-languageCode: en-US
+locale: en-US
 defaultContentLanguage: en
 defaultContentLanguageInSubdir: false
 title: Satvik Gaikwad
@@ -41,15 +41,15 @@ markup:
         subscript:
           enable: false
         superscript:
-          enable: false   
-      strikethrough: false 
+          enable: false
+      strikethrough: false
   highlight:
     codeFences: true
     guessSyntax: false
     lineNos: false
-    lineNumbersInTable: false # Set to false
+    lineNumbersInTable: false
     noClasses: false
-    style: github # No need to change
+    style: github
     tabWidth: 2
 
 outputs:
@@ -64,7 +64,6 @@ outputFormats:
 module:
   hugoVersion:
     extended: true
-    min: 0.146.0
+    min: 0.165.0
   imports:
-    - path: github.com/tom2almighty/hugo-narrow
-    
+    - path: github.com/tom2almighty/hugo-narrow/v2
